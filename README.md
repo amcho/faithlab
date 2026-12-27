@@ -1,3 +1,5 @@
+**Moved: the website is now at https://faithdent.github.io/ (code: https://github.com/FaithDent/faithdent.github.io).**
+
 # FaithLab tooth check
 
 Two devices: the first one shows the picture, has all the buttons and runs the AI; the phone is the camera (QR code).
